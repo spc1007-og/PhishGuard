@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/*.csv
+data/*.tsv
+.DS_Store
+ml/*.joblib
+node_modules/
+contracts/artifacts/
+contracts/cache/
+frontend/dist/
+.pytest_cache/

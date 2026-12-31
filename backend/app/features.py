@@ -16,7 +16,7 @@ _extract = tldextract.TLDExtract(suffix_list_urls=(), cache_dir=None)
 SUSPICIOUS_WORDS = (
     "login", "signin", "verify", "update", "secure", "account", "bank",
     "confirm", "password", "wallet", "free", "bonus", "gift", "urgent",
-    "suspend", "invoice", "payment",
+    "suspend", "invoice", "payment","kyc",
 )
 SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "goo.gl", "ow.ly", "is.gd", "cutt.ly"}
 RISKY_TLDS = {"zip", "xyz", "top", "tk", "ml", "ga", "cf", "gq", "click", "support"}
